@@ -7,8 +7,10 @@ public class Main {
 
         BubbleSorter<Integer> bubbleSorter = new BubbleSorter<>();
         InsertionSorter<Integer> insertionSorter = new InsertionSorter<>();
+        MergeSorter<Integer> mergeSorter = new MergeSorter<>();
         List<Integer> integerList = new ArrayList<>(List.of(5, 2, 6, 9, 12));
         List<Integer> integerList1 = new ArrayList<>(List.of(14,23,12,5,9,2));
+        List<Integer> integerList2 = new ArrayList<>(List.of(22,76,5,4,9,293));
 
         //Bubble
         System.out.println("***" + bubbleSorter.getName() + "***");
@@ -29,6 +31,17 @@ public class Main {
         System.out.println(integerList1);
         System.out.println(SortChecker.isSorted(integerList1));
         System.out.println(insertionSorter.getName() + ". Antal räkningar: " + insertionSorter.getComparisons());
+
+        System.out.println("");
+
+        //Merge
+        System.out.println("***" + mergeSorter.getName() + "***");
+        System.out.println(integerList2);
+        System.out.println(SortChecker.isSorted(integerList2));
+        mergeSorter.sort(integerList2);
+        System.out.println(integerList2);
+        System.out.println(SortChecker.isSorted(integerList2));
+        System.out.println(mergeSorter.getName() + ". Antal räkningar: " + mergeSorter.getComparisons());
 
 
 
