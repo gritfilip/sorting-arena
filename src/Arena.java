@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 
 public class Arena {
@@ -7,6 +8,8 @@ public class Arena {
         int[] sizes = {1000, 5000, 10000};
         for (int size : sizes) {
             List<Integer> randomList = RandomListGenerator.makeRandomList(size);
+            Collections.sort(randomList);
+            Collections.reverse(randomList);
             List<String> algorithmNames = List.of("bubble", "insertion", "merge");
 
             String winnerName = "";
